@@ -165,7 +165,10 @@ make e2e-down     # stop both stacks and delete their data
   It has the form `http://localhost:<port>`; the e2e Nextcloud calls the same
   port on the Docker host, and the setup saves both addresses each run. A port
   other than 8001 needs a stack that already runs there, since `make e2e-up`
-  starts one on :8001 only.
+  starts one on :8001 only. On Linux that stack is published beyond loopback
+  (`SYNAPLAN_BIND=0.0.0.0`): `host.docker.internal` cannot open a port bound
+  only to `127.0.0.1`. Set `SYNAPLAN_BIND=127.0.0.1` to keep it on loopback
+  when no container has to call it.
 - The setup resets the test people, so `make test-e2e` runs again on the same
   stacks.
 - `tests/e2e/synaplan-test-stack.yml` is a Compose overlay for the **Synaplan**
