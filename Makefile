@@ -180,7 +180,15 @@ E2E_SYNAPLAN_PORT := $(shell echo '$(E2E_SYNAPLAN_URL)' | sed -nE 's,^http://(lo
 export SYNAPLAN_PORT := $(E2E_SYNAPLAN_PORT)
 export APP_IMAGE ?= ghcr.io/metadist/synaplan@$(shell grep -oE 'SYNAPLAN_IMAGE_DIGEST:[[:space:]]+sha256:[a-f0-9]+' .github/workflows/ci.yml | awk '{print $$2}')
 export NC_PORT := $(E2E_NC_PORT)
-export WSLENV := $(WSLENV):APP_IMAGE:NC_PORT:SYNAPLAN_PORT
+export WSLENV := $(WSLENV):APP_IMAGE:NC_PORT:SYNAPLAN_PORT:SYNAPLAN_BIND
+# Synaplan publishes the test API on 127.0.0.1. On Linux, host.docker.internal
+# is the Docker bridge and cannot open that address, so Nextcloud fails to
+# register (cURL error 7 on :8001). Publish the test ports on every interface
+# there. macOS and Windows Docker Desktop can open a loopback port from a
+# container, so they keep Synaplan's loopback default.
+ifeq ($(shell uname -s),Linux)
+export SYNAPLAN_BIND ?= 0.0.0.0
+endif
 COMPOSE_E2E := docker compose -p synaplan-nextcloud-e2e -f docker-compose.ci.yml
 COMPOSE_E2E_SYNAPLAN := docker compose -p synaplan-nextcloud-e2e-synaplan \
 	-f $(SYNAPLAN_DIR)/docker-compose.test.yml \
