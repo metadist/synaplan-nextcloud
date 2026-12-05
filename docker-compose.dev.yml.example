@@ -17,7 +17,7 @@
 # /var/www/html look non-empty and the official image skips copying files.
 
 x-nextcloud: &nextcloud
-  image: ${NC_IMAGE:-nextcloud:35-apache@sha256:04f8aab430ca662b0e59fcbf14ebe877fae8490947b93c91cfa9a9d0db16d4ed}
+  image: ${NC_IMAGE:-nextcloud:35-apache@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f}
   volumes:
     - nextcloud_data:/var/www/html
     - ./:/mnt/synaplan_integration
@@ -73,7 +73,7 @@ services:
 
   # Private network only: the Synaplan network already has a service called `db`.
   nextcloud-db:
-    image: mariadb:13.0@sha256:54f493ea0d60b621a5bff84e5b20100f8b86b6efa6b79158e04756c5194a5e4d
+    image: mariadb:13.1@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
     container_name: synaplan-nextcloud-dev-db
     command: --transaction-isolation=READ-COMMITTED
     environment:
