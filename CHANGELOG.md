@@ -8,6 +8,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **Watched folders stay readable beside the chat.** In a window half a
+  screen wide, the list on the Synaplan page cut a folder's name to its first
+  letter and broke its sentence after every word. Pause, Stop watching and
+  Open folder now move below the text when the row is narrow.
 - **Red text is readable.** Stop watching, Remove from Synaplan, Deactivate in
   the AI Users panel and "The generated file could not be loaded" were drawn
   in the fill color of an error card: pale pink on a light page, nearly the
