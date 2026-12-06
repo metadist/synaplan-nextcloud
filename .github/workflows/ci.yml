@@ -16,7 +16,7 @@ concurrency:
 env:
   # The Synaplan the app is tested against; scripts/synaplan-openapi.sh reads
   # it from here and Renovate bumps it (renovate.json5).
-  SYNAPLAN_IMAGE_DIGEST: sha256:ce0072266110b7c793576c011e0a2b7d8dec9e8383b0a8be4e951ac3ade6fd91
+  SYNAPLAN_IMAGE_DIGEST: sha256:84cb8d3146e8a37d07af9f17f987304935864a0f226835e0a3c7214b8938009b
 
 jobs:
   php:
