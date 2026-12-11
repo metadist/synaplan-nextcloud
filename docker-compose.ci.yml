@@ -11,7 +11,7 @@
 
 services:
   nextcloud:
-    image: ${NC_IMAGE:-nextcloud:35-apache@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f}
+    image: ${NC_IMAGE:-nextcloud:35-apache@sha256:5431512180199cf20f008e51f364399d277f532ccbf1c61dec6ea4f98959d378}
     ports:
       - "${NC_PORT:-8081}:80"
     environment:
