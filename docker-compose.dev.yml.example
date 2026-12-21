@@ -17,7 +17,7 @@
 # /var/www/html look non-empty and the official image skips copying files.
 
 x-nextcloud: &nextcloud
-  image: ${NC_IMAGE:-nextcloud:35-apache@sha256:96cdc543cdb9f211d6fbd68fc0fdc81e002fe796f053f20b4b36d8d89591be60}
+  image: ${NC_IMAGE:-nextcloud:35-apache@sha256:5595ae2387a168ecb18f68deb26bd6d18da38e10da689a1b229cc74a231a40cc}
   volumes:
     - nextcloud_data:/var/www/html
     - ./:/mnt/synaplan_integration
