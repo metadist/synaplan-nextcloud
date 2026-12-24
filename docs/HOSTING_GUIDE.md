@@ -24,8 +24,10 @@ This guide covers the features shipped for the hosting scenario:
 - A running **Synaplan** instance reachable from your Nextcloud server over HTTPS.
 - A Synaplan **admin account**, and an **admin API key** for it
   (Synaplan → Settings → API Keys → *Create key* while logged in as an admin).
-  In per-user mode this key is used only to provision accounts and mint per-user
-  keys — never for end-user traffic.
+  Give that key full access (`*`). A key made without chosen scopes only
+  reaches the model gateway, so it cannot create accounts. In per-user mode
+  this key is used only to provision accounts and mint per-user keys — never
+  for end-user traffic.
 - Nextcloud 33–35, PHP 8.2+.
 
 ---

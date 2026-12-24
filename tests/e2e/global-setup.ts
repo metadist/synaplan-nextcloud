@@ -209,7 +209,9 @@ export default async function globalSetup(): Promise<void> {
 
 	const synaplan = await synaplanAs(SYNAPLAN_ADMIN)
 	const created = await synaplan.post('/api/v1/apikeys', {
-		data: { name: `Nextcloud e2e ${new Date().toISOString()}` },
+		// A key made without scopes only reaches the model gateway. Provisioning
+		// needs a full-access admin key.
+		data: { name: `Nextcloud e2e ${new Date().toISOString()}`, scopes: ['*'] },
 	})
 	expect(created.ok(), 'creating the Synaplan API key').toBe(true)
 	const { api_key: apiKey } = (await created.json()) as {
