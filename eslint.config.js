@@ -12,6 +12,7 @@ export default [
 			'@stylistic/function-paren-newline': 'off',
 			'@stylistic/implicit-arrow-linebreak': 'off',
 			'@stylistic/exp-list-style': 'off',
+			'@stylistic/list-style': 'off',
 			'@stylistic/member-delimiter-style': 'off',
 			'vue/first-attribute-linebreak': 'off',
 			'vue/html-closing-bracket-newline': 'off',
