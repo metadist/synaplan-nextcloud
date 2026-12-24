@@ -81,7 +81,7 @@ php /path/to/nextcloud/occ app:enable synaplan_integration
 
 1. Go to **Admin Settings** → **Synaplan Integration**
 2. Enter your Synaplan instance URL (e.g., `https://synaplan.example.com`)
-3. Enter your Synaplan API key
+3. Enter your Synaplan API key. For accounts created by the administrator, that key needs full access (`*`); a default key only reaches the model gateway.
 4. Click **Test connection** to verify
 
 ### Language & AI behaviour (admin)
