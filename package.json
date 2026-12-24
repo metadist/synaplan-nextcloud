@@ -16,8 +16,13 @@
   },
   "prettier": "@nextcloud/prettier-config",
   "overrides": {
+    "axios": "^1.23.0",
+    "cross-spawn": "^7.1.2",
     "esbuild": "^0.28.1",
-    "fast-xml-parser": "^5.7.0"
+    "fast-xml-parser": "^5.12.1",
+    "minimatch": "^11.0.22",
+    "semver": "^7.8.6",
+    "webdav": "^5.12.1"
   },
   "dependencies": {
     "@mdi/svg": "^7.4.47",
