@@ -22,7 +22,7 @@ Bring Synaplan's AI into Nextcloud Files:
 
 Requires a Synaplan with the OAuth2 server for clouds. Three ways to connect: one shared account, accounts created by the administrator, or each person connects their own Synaplan account.
 	]]></description>
-	<version>2.1.0</version>
+	<version>2.1.1</version>
 	<licence>Apache-2.0</licence>
 	<author mail="info@synaplan.com" homepage="https://synaplan.com">Synaplan</author>
 	<namespace>SynaplanIntegration</namespace>

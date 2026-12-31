@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## 2.1.1 – 2026-12-31
+
+Two display fixes and an updated library. Nothing changes in how the app
+talks to Synaplan, and the update brings no new tables or background jobs.
+
 ### Fixed
 
 - **Watched folders stay readable beside the chat.** In a window half a
@@ -16,6 +21,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   the AI Users panel and "The generated file could not be loaded" were drawn
   in the fill color of an error card: pale pink on a light page, nearly the
   page color on a dark one. They now use Nextcloud's error text color.
+
+### Security
+
+- The app's pages ship axios 1.23.0, which fixes a published advisory about
+  request addresses in versions before 1.22.0.
 
 ## 2.1.0 – 2026-11-24
 
